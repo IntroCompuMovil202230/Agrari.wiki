@@ -3,4 +3,5 @@
 **Proyecto:** Agrari
 
 
-![Presentacion_grupo_agrari_github](https://user-images.githubusercontent.com/52805660/187456797-2d1dbbdc-51b1-43ce-a82f-7810fe866eb3.png)
+
+![Presentacion_integreantes_grupo](https://user-images.githubusercontent.com/52805660/187457133-ded71e03-dd63-48f6-9e6a-d45c81c2296f.png)
